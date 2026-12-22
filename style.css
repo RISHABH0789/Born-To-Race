@@ -16,7 +16,7 @@ body{
     align-items: center;
 }
 h1{
-    font-size: 3rem;
+    font-size: 2rem;
     margin-bottom: 1rem;
     color: rgb(255, 72, 0);
     text-decoration: underline;
@@ -25,6 +25,7 @@ h1{
 }
 #download-buttons{
     font-family: monospace, sans-serif;
+    text-decoration: none;
     padding: 10px 10px;
     margin-right: 10px;
     font-size: 1.2rem;
@@ -41,8 +42,8 @@ h1{
 }
 article{
     width: 80%;
-    max-width: 800px;
-    margin-top: 20px;
+    max-width: 50rem;
+    margin-top: 2rem;
     padding: 20px;
     background-color: rgb(34, 34, 34);
     border-radius: 10px;
@@ -65,3 +66,21 @@ footer a{
 footer a:hover{
     text-decoration: underline;
 }
+
+@media (max-width: 600px){
+    #download-buttons{
+        padding: 7px 8px;
+        gap: 10px;
+        font-size: 0.9rem;
+    }
+    #links{
+        display: flex;
+        gap: 20px;
+    }
+
+    article{
+        width: 90%;
+        padding: 15px;
+    }
+}
+
